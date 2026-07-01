@@ -32,4 +32,8 @@ public class ServicioTuristico {
     public String toString() {
         return nombre + " (" + duracionHoras + "hrs)";
     }
+
+    public String mostrarInformacion(){
+        return "⛳️ " + nombre + " (" + duracionHoras + "hrs)";
+    }
 }

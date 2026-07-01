@@ -23,4 +23,9 @@ public class RutaGastronomica extends ServicioTuristico{
     public String toString() {
         return super.toString() + ": Ruta Gastronómica con " + numeroDeParadas + " paradas";
     }
+
+    @Override
+    public String mostrarInformacion(){
+        return "🍕 " + super.toString() + ": Ruta Gastronómica con " + numeroDeParadas + " paradas";
+    }
 }

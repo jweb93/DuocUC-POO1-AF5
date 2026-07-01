@@ -23,4 +23,9 @@ public class PaseoLacustre extends ServicioTuristico{
     public String toString() {
         return super.toString() + ": Paseo Lacustre en " + tipoEmbarcacion;
     }
+
+    @Override
+    public String mostrarInformacion(){
+        return "🚤 " + super.toString() + ": Paseo Lacustre en " + tipoEmbarcacion;
+    }
 }

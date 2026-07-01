@@ -23,4 +23,9 @@ public class ExcursionCultural extends ServicioTuristico{
     public String toString() {
         return super.toString() + ": Excursión Cultural en " + lugarHistorico;
     }
+
+    @Override
+    public String mostrarInformacion(){
+        return "🏔️ " + super.toString() + ": Excursión Cultural en " + lugarHistorico;
+    }
 }

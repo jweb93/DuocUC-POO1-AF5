@@ -1,5 +1,5 @@
 ![Duoc UC](https://www.duoc.cl/wp-content/uploads/2022/09/logo-0.png)
-# 🧠 Actividad Formativa 4 – Desarrollo Orientado a Objetos I
+# 🧠 Actividad Formativa 5 – Desarrollo Orientado a Objetos I
 
 ## 💻 Proyecto: Llanquihue Tour App
 ## 👤 Autor del proyecto
@@ -11,24 +11,29 @@
 ---
 
 ## 📘 Descripción general del sistema
-Este proyecto da respuesta a la Actividad Formativa 4 de la asignatura 
+Este proyecto da respuesta a la Actividad Formativa 5 de la asignatura 
 *Desarrollo Orientado a Objetos I*, en la cual se busca 
-desarrollar un programa Java que aplique jerarquías de clases
-con herencia simple. 
+desarrollar un programa Java que aplique polimorfismo y colecciones genéricas. 
 
 El programa desarrollado trabaja con las siguientes clases:
 1. **ServicioTuristico**: representa un servicio turístico genérico que posee
-nombre y duración en horas.
+nombre y duración en horas. Además cuenta con un método mostrarInformacion() que será
+sobreescrito por subclases.
 2. **RutaGastronómica**: representa un tipo de servicio turístico, de modo que hereda
-de la clase ServicioTurístico y además incorpora número de paradas.
+de la clase ServicioTurístico y además incorpora número de paradas. Sobreescribe
+el método mostrarInformacion().
 3. **PaseoLacustre**: representa un tipo de servicio turístico, de modo que hereda
-   de la clase ServicioTurístico y además incorpora tipo de embarcación.
+   de la clase ServicioTurístico y además incorpora tipo de embarcación. Sobreescribe
+   el método mostrarInformacion().
 5. **ExcursionCultural**: representa un tipo de servicio turístico, de modo que hereda
-   de la clase ServicioTurístico y además incorpora lugar histórico.
+   de la clase ServicioTurístico y además incorpora lugar histórico. Sobreescribe
+   el método mostrarInformacion().
 6. **GestorServicios**: clase destinada a declarar e instanciar objetos de las
-clases anteriores con la finalidad de imprimirlas en consola.
+clases anteriores con la finalidad de almacenarlas en un arreglo genérico de Servicios
+ Turísticos.
 7. **Main**: clase principal que ejecuta el programa. Inicializa un objeto
-de la clase GestorServicios para imprimir el listado Servicios turísticos creados.
+de la clase GestorServicios para gestionar un arreglo interno de Servicios Turísticos y 
+recorrerlo para ejecutar el método mostrarInformacion().
 
 ---
 
@@ -56,7 +61,7 @@ src
 1. Clone el repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/jweb93/DuocUC-POO1-AF4.git
+git clone https://github.com/jweb93/DuocUC-POO1-AF5.git
 ```
 
 2. Abra el proyecto en IntelliJ IDEA.
@@ -65,8 +70,9 @@ git clone https://github.com/jweb93/DuocUC-POO1-AF4.git
 
 ---
 
-**Repositorio GitHub:** https://github.com/jweb93/DuocUC-POO1-AF4
-**Fecha de entrega:** \[23/06/2026]
+**Repositorio GitHub:** https://github.com/jweb93/DuocUC-POO1-AF5
+
+**Fecha de entrega:** \[30/06/2026]
 
 ---
 
